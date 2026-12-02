@@ -14,7 +14,7 @@ function NoteCard({id, title, body, onDelete }) {
             : "pr-8 text-[22px] font-normal break-words"
         }
       >
-        {title}+{" "}
+        {title}{" "}
       </h3>
       {isExpanded && (
         <p
